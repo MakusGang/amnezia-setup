@@ -1,0 +1,2 @@
+CONTAINER ID   IMAGE                        COMMAND                  CREATED          STATUS                    PORTS                                                                                              NAMES
+2f747b04273d   ghcr.io/wg-easy/wg-easy:13   "docker-entrypoint.s…"   18 minutes ago   Up 18 minutes (healthy)   0.0.0.0:51820->51820/udp, [::]:51820->51820/udp, 0.0.0.0:51821->51821/tcp, [::]:51821->51821/tcp   amnezia-awg
